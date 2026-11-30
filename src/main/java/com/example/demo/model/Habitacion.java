@@ -3,7 +3,8 @@ package com.example.demo.model;
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "habitaciones", uniqueConstraints = @UniqueConstraint(columnNames = { "hotel_id", "numero" }) // Único dentro de cada hotel
+@Table(name = "habitaciones", uniqueConstraints = @UniqueConstraint(columnNames = { "hotel_id", "numero" }) 
+// Único dentro de cada hotel
                                                                                                                                                                                                        
 )
 public class Habitacion {
